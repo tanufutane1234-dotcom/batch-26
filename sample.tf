@@ -1,7 +1,6 @@
 provider "aws" {
   region = "ap-south-1"
-  access_key = "AKIAIOSFODNN7EXAMPLE"
-  secret_key = "wJalrXUtnFEMI/K7MDENG/bPxRcfiCYz11m364089"
+  
 }
 resource "aws_instance" "Terraform" {
   ami = "ami-019b0ae26e4690753"
